@@ -4,7 +4,21 @@ Bu sayfada **SD Proje Araçları (SD Tools)** yazılımının sürümlerinde yap
 
 ---
 
-## 🛠️ Sürüm 3.0.3 (27 Kasım 2026) - *Güncel Sürüm*
+## ☁️ Sürüm 3.1 (1 Aralık 2026) - *Güncel Sürüm*
+
+- **💾 Yedekleme – Model Dosyalarında Yalnızca Son 2 Sürüm:**
+  - Yeni seçenek: *"Model dosyalarında yalnızca son 2 sürümü yedekle"* (varsayılan kapalı). **ideCAD**, **ETABS** ve **SAP2000** için ayrı ayrı açılabilir; seçim ayarlarda saklanır.
+  - Adı `YYMMDD-PROJEKODU-PROJEADI[-BLOK]-Dnn` standardına uyan modeller (ör. `261126-SD293-FUZUL-A-D02.ide11`) her klasörde kendi içinde gruplanır; önce tarihe, sonra `Dnn` numarasına göre en yeni **2** sürüm alınır.
+  - Adı standarda uymayan dosyalar **her zaman yedeklenir**. ETABS / SAP2000 için bu modda yalnızca `.edb` / `.sdb` kopyalanır; aynı adlı `.e2k`, `.s2k`, `.ebk`, `.$et`, analiz çıktıları vb. atlanır.
+- **🗑️ Hedefteki Eski Sürümleri Silme (isteğe bağlı):**
+  - *"Hedefteki (buluttaki) eski model sürümlerini sil"* seçeneği (varsayılan kapalı) yedekleme bitince hedefte her modelin en yeni 2 sürümü dışındaki eski sürümleri siler.
+  - Silmeden önce onay penceresi: dosya sayısı, toplam boyut ve istenirse dosya listesi. En yeni sürümler hedefte sağlam (aynı boyutta, hatasız) bulunmazsa o modelde silme yapılmaz. Kaynak klasöre asla dokunulmaz.
+  - Google Drive ile eşitlenen klasörde silinen dosyalar Drive'ın Çöp kutusuna gider (yaklaşık 30 gün geri alınabilir).
+- **📊 Rapor:** Atlanan eski sürüm sayısı ve kazanılan alan, silinen sürümler ve boşaltılan alan sonuç penceresinde ve `_yedekleme_logu_*.txt` raporunda gösterilir.
+
+---
+
+## 🛠️ Sürüm 3.0.3 (27 Kasım 2026)
 
 - **💾 Yedekleme – Uzun Dosya Yolları:**
   - 260 karakteri aşan dosya yolları (ör. harici diskteki `D:\YEDEK\...` hedefinde derin proje klasörleri) artık kopyalanır. Uygulama açılışta .NET'in uzun yol modunu açar ve uzun yolları Windows'un `\\?\` önekiyle işler.

@@ -1,4 +1,4 @@
-# 🏗️ SD Proje Araçları (SD Tools) v3.0.3
+# 🏗️ SD Proje Araçları (SD Tools) v3.1
 
 Statik Dizayn Mühendislik için özel olarak geliştirilmiş **SD Proje Araçları (SD Tools)**; ETABS, SAP2000, SAFE, ideCAD, STA4CAD ve Revit gibi yapısal analiz/BIM yazılımları ile mimari/CAD projelerinin bakımını, temizliğini ve yedeklenmesini tek merkezden yöneten **hepsi-bir-arada (All-in-One)** mühendislik çalışma süitidir.
 
@@ -8,7 +8,7 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 
 ---
 
-## 📦 Kurulum ve Dağıtım (v3.0.3)
+## 📦 Kurulum ve Dağıtım (v3.1)
 
 - **🚀 Kurulum Sihirbazı (`SDTools_Setup.exe` - Önerilen):**
   Tek dosyalık **`SDTools_Setup.exe`** kurulum paketini çalıştırarak yazılımı bilgisayarınıza (`%LocalAppData%\Programs\SDTools` veya `C:\Program Files\SDTools` altına) kurabilirsiniz. Kurulum sihirbazı:
@@ -44,6 +44,7 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
    - **➕ Özel Uzantılar & Çift Kolonlu Akıllı Filtreleme:** `ideCAD`, `CAD`, `Revit (.rvt, .rfa, .rte)`, `ETABS`, `SAP2000`, `SAFE`, `STA4CAD`, `Fischer`, `idea Statika`, `SketchUp`, `IFC`, `Excel`, `Word`, `PowerPoint`, `PDF`, `Metin`, `Arşiv`, `Yedek Dosyaları (.bak, .ebk, .sbk, .fbk)`, `Resim`, `Video` kategorilerine ek olarak **`➕ Özel Uzantılar`** kutusuyla istediğiniz özel dosya uzantılarını da yedeklemeye dahil edebilirsiniz.
    - **⚡ Artımlı (Incremental) ve Atomik Yedekleme:** Değişmemiş dosyaları saniyeler içinde atlar; kopyalanan dosyaları önce geçici (`.tmp`) dosyaya yazıp işlem tamamlandığında atomik olarak hedefe yerleştirir. Böylece kesinti veya iptal durumunda hedefteki eski sağlam yedek asla bozulmaz.
    - Tarih ve dosya boyutu (MB) filtreleme desteği.
+   - **☁️ Model Dosyalarında Yalnızca Son 2 Sürüm:** Bulut (sigorta) yedeğinde ideCAD, ETABS ve SAP2000 modellerinin tüm ara sürümleri yerine her klasörde yalnızca en yeni 2 sürümü alınır (`YYMMDD-PROJEKODU-PROJEADI[-BLOK]-Dnn` ad standardına göre). İsteğe bağlı olarak hedefteki eski sürümler, en yeni sürümler doğrulandıktan ve onay alındıktan sonra silinir.
    - Her işlem sonunda hedef klasörde tarihçeli detaylı denetim raporu (`_yedekleme_logu_*.txt`) üretir.
 
 3. **📁 Yeni Proje Kurulum Modülü:**
@@ -88,11 +89,12 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 3. **Artımlı Yedekleme ve Filtreler:**
    - **Artımlı Yedekleme:** Hedefte zaten aynı boyutta ve güncellikte bulunan dosyaları atlayarak yedekleme süresini büyük ölçüde kısaltır.
    - **Tarih ve Boyut Filtresi:** Belirli bir tarihten sonra değişen veya belirli bir MB sınırının altındaki dosyaları filtreleyebilirsiniz.
+   - **Yalnızca Son 2 Sürüm:** *"Model dosyalarında yalnızca son 2 sürümü yedekle"* işaretlenince altındaki programlarda (ideCAD, ETABS, SAP2000) aynı modelin yalnızca en yeni 2 sürümü kopyalanır; adı standarda uymayan dosyalar her zaman yedeklenir. *"Hedefteki (buluttaki) eski model sürümlerini sil"* de işaretliyse yedekleme sonunda silinecek dosyalar bir onay penceresinde gösterilir.
 4. **Yedeklemeyi Başlat:** İşlem sonunda hedef klasörde detaylı `_yedekleme_logu_YYYYMMDD_HHMMSS.txt` raporu oluşturulur.
 
 ---
 
-## 🛡️ Korunan Dosya Uzantıları ve Kategoriler (v3.0.3)
+## 🛡️ Korunan Dosya Uzantıları ve Kategoriler (v3.1)
 
 | Kategori | Uzantılar | Varsayılan Durum |
 | :--- | :--- | :--- |
@@ -121,4 +123,4 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 
 ---
 
-*Geliştirici: Statik Dizayn Mühendislik • Web: https://statikdizayn.com • Sürüm: v3.0.3 • Powered by Google Gemini & Anthropic Claude*
+*Geliştirici: Statik Dizayn Mühendislik • Web: https://statikdizayn.com • Sürüm: v3.1 • Powered by Google Gemini & Anthropic Claude*
