@@ -4,7 +4,18 @@ Bu sayfada **SD Proje Araçları (SD Tools)** yazılımının sürümlerinde yap
 
 ---
 
-## ☁️ Sürüm 3.1 (1 Aralık 2026) - *Güncel Sürüm*
+## 🔧 Sürüm 3.1.1 (3 Aralık 2026) - *Güncel Sürüm*
+
+- **📝 Künye – I katsayısı korunur:** TBDY 2018 projelerinde BKS (bina kullanım sınıfı) boşken künyede kayıtlı I (bina önem katsayısı) değeri artık forma yüklenir; *"Künyeyi Güncelle"* ile silinmez. I kayıtlı değilse BKS'den hesaplanır.
+- **📁 Klasör adları:** `SD298 FUZUL`, `SD-298-FUZUL`, `SD298_FUZUL` gibi adlardan da SD kodu ve proje adı okunur (Fihrist ve kod önerisiyle aynı kural). Kod okunamazsa önceki projenin kodu kutuda kalmaz.
+- **💾 Yedekleme:** 3. bölümde türü seçili olmayan programa (ör. ETABS) *"son 2 sürüm"* filtresi ve hedefte silme uygulanmaz. Model adlarında `İ / I / ı / i` farkı aynı model sayılır (`PENDİK` = `PENDIK`).
+- **📚 Fihrist:** Projeler ana dizini veya arşiv klasörü değişince sekme yeniden yüklenir.
+- **📦 Künye Paketi:** İçerik karşılaştırması anahtar sırası ve `3` / `3.0` yazım farkından etkilenmez; yapılacak işlem yoksa *"İçe Aktar"* pasif kalır.
+- **🧹 Küçük düzeltmeler:** Excel'e aktarma ve künye paketi yazımında hata olursa geçici `.tmp` dosyası kalmaz; *"Nasıl Kullanılır?"* rehberine *"son 2 sürüm"* yedekleme özelliği eklendi.
+
+---
+
+## ☁️ Sürüm 3.1 (1 Aralık 2026)
 
 - **💾 Yedekleme – Model Dosyalarında Yalnızca Son 2 Sürüm:**
   - Yeni seçenek: *"Model dosyalarında yalnızca son 2 sürümü yedekle"* (varsayılan kapalı). **ideCAD**, **ETABS** ve **SAP2000** için ayrı ayrı açılabilir; seçim ayarlarda saklanır.
