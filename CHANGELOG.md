@@ -4,7 +4,21 @@ Bu sayfada **SD Proje Araçları (SD Tools)** yazılımının sürümlerinde yap
 
 ---
 
-## 🔧 Sürüm 3.1.1 (3 Aralık 2026) - *Güncel Sürüm*
+## 🏢 Sürüm 3.2 (8 Aralık 2026) - *Güncel Sürüm*
+
+- **🏢 Künye – Müşteri ve Mimar listeden seçilir:**
+  - İki alan da kayıtlı künyelerdeki adlardan oluşan açılır liste oldu (Müşteri ve Mimar listeleri ayrı). Yazmaya başlayınca liste daralır; Türkçe karakter ve büyük/küçük harf farkı gözetilmez (`kut` → *Kuts International*).
+  - Listede olmayan ad, listenin sonundaki **"+ Yeni firma…"** ile bilerek eklenir. Elle yazılıp kaydedilirse kaydetmeden önce sorulur; benzer kayıtlı adlar (ör. *Kuts* ↔ *Kuts International*) tek tıkla seçilebilir. Yalnızca yazım farkı olan ad (`KUTS INTERNATIONAL`) kayıtlı yazıma bağlanır.
+  - Forma yüklenen eski künyedeki ad değiştirilmeden kaydedilirse soru sorulmaz.
+- **🏷️ Künye – Kullanım:** *Konum ve Tapu Bilgileri* bölümüne **Kullanım** listesi eklendi: Konut, Otel, Hastane, Cami, AVM, Eğitim, Fabrika, Ofis, Yüksek Yapı, Ulaşım (SDWorkTime ile aynı liste). Künyede bu listede olmayan eski bir değer varsa (ör. *Büro*) korunur.
+- **📚 Proje Fihristi – yeni sütunlar ve filtreler:**
+  - **Kullanım**, **Alan (m²)** ve **Beton** sütunları. Alan sayısal sıralanır; üst düzeyde alan yoksa blok alanlarının toplamı gösterilir.
+  - **Kullanım** ve **Beton** filtreleri (bloklardan herhangi birinin betonu eşleşirse proje listelenir) ve yapı alanı için **en az – en çok m²** aralık filtresi.
+- **🔗 Proje Fihristi – tıklanabilir bağlantılar:** Notlar'daki `http://`, `https://` ve `www.` ile başlayan adresler (ör. Google Haritalar konumu) altı çizili bağlantı olarak gösterilir, tıklanınca tarayıcıda açılır. Yalnızca web adresleri açılır; uzun adresler satıra sığacak şekilde kaydırılır.
+
+---
+
+## 🔧 Sürüm 3.1.1 (3 Aralık 2026)
 
 - **📝 Künye – I katsayısı korunur:** TBDY 2018 projelerinde BKS (bina kullanım sınıfı) boşken künyede kayıtlı I (bina önem katsayısı) değeri artık forma yüklenir; *"Künyeyi Güncelle"* ile silinmez. I kayıtlı değilse BKS'den hesaplanır.
 - **📁 Klasör adları:** `SD298 FUZUL`, `SD-298-FUZUL`, `SD298_FUZUL` gibi adlardan da SD kodu ve proje adı okunur (Fihrist ve kod önerisiyle aynı kural). Kod okunamazsa önceki projenin kodu kutuda kalmaz.

@@ -1,4 +1,4 @@
-# 🏗️ SD Proje Araçları (SD Tools) v3.1.1
+# 🏗️ SD Proje Araçları (SD Tools) v3.2
 
 Statik Dizayn Mühendislik için özel olarak geliştirilmiş **SD Proje Araçları (SD Tools)**; ETABS, SAP2000, SAFE, ideCAD, STA4CAD ve Revit gibi yapısal analiz/BIM yazılımları ile mimari/CAD projelerinin bakımını, temizliğini ve yedeklenmesini tek merkezden yöneten **hepsi-bir-arada (All-in-One)** mühendislik çalışma süitidir.
 
@@ -8,7 +8,7 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 
 ---
 
-## 📦 Kurulum ve Dağıtım (v3.1.1)
+## 📦 Kurulum ve Dağıtım (v3.2)
 
 - **🚀 Kurulum Sihirbazı (`SDTools_Setup.exe` - Önerilen):**
   Tek dosyalık **`SDTools_Setup.exe`** kurulum paketini çalıştırarak yazılımı bilgisayarınıza (`%LocalAppData%\Programs\SDTools` veya `C:\Program Files\SDTools` altına) kurabilirsiniz. Kurulum sihirbazı:
@@ -51,11 +51,12 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
    - Proje kodu + adıyla (`SD298-FUZUL PENDİK`) proje klasörünü ve `config.json`'da tanımlı standart alt klasör ağacını tek tıkla oluşturur; isteğe bağlı şablon dosyalarını üzerine yazmadan kopyalar.
    - Proje ana dizini ve **arşiv klasörleri** (bitmiş projelerin taşındığı yerler; her bilgisayarda ayrı seçilir) taranarak sıradaki boş proje kodu önerilir.
    - TBDY 2018 / DBYBHY 2007 künye formuyla proje klasörüne `proje_bilgi.json` yazar; künye yedeklemeye otomatik dahil edilir.
-   - Künyede rol (Müellif / Taşeron / Revizyon / Kontrol-Rapor), müşteri, mimar, başlangıç tarihi, durum, yapı türü ve taşıyıcı sistem de tutulur; `💾 Künyeyi Güncelle` formda olmayan bilgileri (blok listesi vb.) silmez.
+   - Künyede rol (Müellif / Taşeron / Revizyon / Kontrol-Rapor), müşteri, mimar, başlangıç tarihi, durum, kullanım, yapı türü ve taşıyıcı sistem de tutulur; `💾 Künyeyi Güncelle` formda olmayan bilgileri (blok listesi vb.) silmez.
+   - **Müşteri ve Mimar** kayıtlı künyelerdeki adlardan seçilen, yazdıkça daralan açılır listelerdir; yeni ad `+ Yeni firma…` ile bilerek eklenir ve benzer kayıtlı ad varsa uyarılır (aynı firmanın iki farklı yazımla kaydedilmesini önler).
 
 4. **📚 Proje Fihristi Modülü:**
-   - Proje ana dizini ve arşiv klasörlerindeki tüm projeleri `proje_bilgi.json` künyelerinden tek listede gösterir; Türkçe karakter duyarsız arama ve 10 filtre (rol, müşteri, yapı türü, durum, döşeme, yönetmelik, il, zemin sınıfı, taşıyıcı sistem, başlangıç yılı) ile daraltılır.
-   - Seçilen projenin konum, deprem, zemin, malzeme ve blok bilgileri ayrıntı panelinde görünür; `✏️ Künyeyi Düzenle` projeyi künye formuna yükler, `📊 Excel'e Aktar` listelenen projeleri `.xlsx` dosyasına yazar.
+   - Proje ana dizini ve arşiv klasörlerindeki tüm projeleri `proje_bilgi.json` künyelerinden tek listede gösterir; Türkçe karakter duyarsız arama, 12 filtre (rol, müşteri, yapı türü, kullanım, durum, döşeme, beton, yönetmelik, il, zemin sınıfı, taşıyıcı sistem, başlangıç yılı) ve yapı alanı (en az – en çok m²) aralığıyla daraltılır. Yapı alanı sütunu sayısal sıralanır.
+   - Seçilen projenin konum, deprem, zemin, malzeme ve blok bilgileri ayrıntı panelinde görünür; notlardaki web bağlantıları (ör. Google Haritalar konumu) tıklanınca tarayıcıda açılır; `✏️ Künyeyi Düzenle` projeyi künye formuna yükler, `📊 Excel'e Aktar` listelenen projeleri `.xlsx` dosyasına yazar.
    - **Bilgisayarlar arası künye taşıma:** `📦 Künye Paketi Ver` listelenen projelerin künyelerini tek bir `.zip` paketine koyar; diğer bilgisayarda `📥 Künye Paketi Al` paketi **SD koduna göre** yerel proje klasörleriyle eşleştirir. Önizlemede eklenecek / aynı / farklı / atlanacak künyeler listelenir; var olan künyenin üzerine yalnızca açıkça istenirse yazılır (eskisi `.bak` olarak saklanır) ve paketin yanına içe aktarma raporu yazılır.
 
 5. **🛡️ Sistem Klasörü ve Sembolik Bağ Koruması:**
@@ -94,7 +95,7 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 
 ---
 
-## 🛡️ Korunan Dosya Uzantıları ve Kategoriler (v3.1.1)
+## 🛡️ Korunan Dosya Uzantıları ve Kategoriler (v3.2)
 
 | Kategori | Uzantılar | Varsayılan Durum |
 | :--- | :--- | :--- |
@@ -123,4 +124,4 @@ Gelecekte eklenecek yeni modüllere ve sekmelere (pafta düzenleme, metraj, mode
 
 ---
 
-*Geliştirici: Statik Dizayn Mühendislik • Web: https://statikdizayn.com • Sürüm: v3.1.1 • Powered by Google Gemini & Anthropic Claude*
+*Geliştirici: Statik Dizayn Mühendislik • Web: https://statikdizayn.com • Sürüm: v3.2 • Powered by Google Gemini & Anthropic Claude*
