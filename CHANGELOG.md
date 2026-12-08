@@ -4,7 +4,14 @@ Bu sayfada **SD Proje Araçları (SD Tools)** yazılımının sürümlerinde yap
 
 ---
 
-## 🏢 Sürüm 3.2 (8 Aralık 2026) - *Güncel Sürüm*
+## 🔧 Sürüm 3.2.1 (8 Aralık 2026) - *Güncel Sürüm*
+
+- **📝 Künye – çok satırlı Notlar:** Notlar alanında Enter ile yeni satıra geçilir; birden fazla bağlantı (ör. konum, mimari proje adresi) ayrı satırlara yazılabilir. Uzun satırlar kaydırılır, kutu gerektiğinde kaydırma çubuğu gösterir.
+- **📚 Proje Fihristi:** Notlar özette yazıldığı gibi satır satır gösterilir; her satırdaki bağlantı ayrı ayrı tıklanabilir.
+
+---
+
+## 🏢 Sürüm 3.2 (8 Aralık 2026)
 
 - **🏢 Künye – Müşteri ve Mimar listeden seçilir:**
   - İki alan da kayıtlı künyelerdeki adlardan oluşan açılır liste oldu (Müşteri ve Mimar listeleri ayrı). Yazmaya başlayınca liste daralır; Türkçe karakter ve büyük/küçük harf farkı gözetilmez (`kut` → *Kuts International*).
